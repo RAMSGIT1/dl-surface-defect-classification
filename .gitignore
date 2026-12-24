@@ -1,0 +1,13 @@
+# Saved model weights (large file)
+outputs/*.pth
+
+# Python / Jupyter cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local virtual environments
+DL/
+.venv/
+venv/
+.env
